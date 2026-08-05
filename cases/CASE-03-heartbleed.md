@@ -11,6 +11,7 @@ This search identifies the largest packet observed for each attack type. Heartbl
 <img width="1709" height="491" alt="Screenshot 2026-08-01 at 12 14 43 AM" src="https://github.com/user-attachments/assets/709d8ffd-04c8-41aa-a831-66a4e0dcd9fe" />
 
 **Heartbleed Port 444**
+
 Heartbleed: request/response size asymmetry
 
 Packets filtered with ip.addr == 192.168.10.51 && tcp.port == 444 && tls.heartbeat_message, isolating the abused TLS heartbeats on the Heartbleed target. The signature is visible directly in the Length column: attacker heartbeat requests (172.16.0.1 → 192.168.10.51) are a constant 132 bytes, while the server responses (192.168.10.51 → 172.16.0.1) return 4410, 5858, 7306, 8754, 10202 bytes — 30–75× larger than the request. A legitimate heartbeat echoes back the same payload it received; here the oversized responses are chunks of the server's own process memory. The tight request→response cadence repeating across 14:12:20–14:12:30+ shows the exploit running in a loop to scrape memory continuously.
