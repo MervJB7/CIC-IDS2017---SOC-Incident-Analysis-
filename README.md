@@ -54,6 +54,6 @@ cicids2017-soc/
 
 ## References
 
-- Sharafaldin, Lashkari, Ghorbani (2018), *Toward Generating a New Intrusion Detection Dataset and Intrusion Traffic Characterization*, ICISSP.
+- [SOC Runbook](https://github.com/jacobtaylorsec/soc-runbook/tree/master)
 - [MITRE ATT&CK](https://attack.mitre.org/)
 - [https://intrusion-detection.distrinet-research.be/CNS2022/CICIDS2017.html](https://www.unb.ca/cic/datasets/ids-2017.html)
